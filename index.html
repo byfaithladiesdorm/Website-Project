@@ -49,15 +49,65 @@
     color: #991b1b;
     border: 1px solid #fca5a5;
     }  
+    /* Main navigation buttons */
+.main-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px 0;
+}
+
+.main-nav a {
+    display: inline-block;
+    padding: 10px 15px;
+    background-color: #edf5ef;
+    color: #245c43;
+    border: 1px solid #c7ddce;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+/* When someone hovers or taps a navigation link */
+.main-nav a:hover,
+.main-nav a:active {
+    background-color: #245c43;
+    color: white;
+    border-color: #245c43;
+}
+
+/* Keyboard accessibility */
+.main-nav a:focus-visible {
+    outline: 3px solid #91b99e;
+    outline-offset: 3px;
+}
+
+/* Mobile navigation */
+@media (max-width: 600px) {
+    .main-nav {
+        gap: 8px;
+    }
+
+    .main-nav a {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+}
   </style>
 </head>
 <body>
 <header>
   <div class="wrap nav">
     <a class="brand" href="#home">By Faith Ladies Dormitory <small>Santa Cruz, Laguna</small></a>
-    <nav aria-label="Main navigation">
-      <a href="#rooms">Rooms & Rates</a><a href="#availability">Availability</a><a href="#location">Location</a><a href="#faqs">FAQs</a><a href="#contact">Contact</a>
-    </nav>
+    <nav class="main-nav" aria-label="Main navigation">
+    <a href="#rooms">Rooms & Rates</a>
+    <a href="#availability">Availability</a>
+    <a href="#location">Location</a>
+    <a href="#faqs">FAQs</a>
+    <a href="#contact">Contact</a>
+</nav>
   </div>
 </header>
 
