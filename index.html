@@ -39,6 +39,16 @@
     .contact{background:var(--pale);padding:48px 0}.contact-box{display:flex;align-items:center;justify-content:space-between;gap:24px}
     footer{padding:25px 0;color:var(--muted);font-size:13px}
     @media(max-width:760px){.hero-grid,.two-col{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.hero{padding:54px 0 44px}nav{gap:10px}nav a{font-size:12px}.nav{align-items:flex-start;padding:14px 0;flex-direction:column}.brand{order:0;text-align:left}nav{order:1}.contact-box{align-items:flex-start;flex-direction:column}}
+    .status.available {
+    background-color: #dcfce7;
+    color: #166534;
+    border: 1px solid #86efac;
+    }
+    .status.unavailable {
+    background-color: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fca5a5;
+    }  
   </style>
 </head>
 <body>
@@ -84,9 +94,9 @@
       <div class="panel"><h3>Current room availability</h3><p>Check the room types below for the latest vacancy status.</p>
         <ul class="status-list">
           <!-- To update vacancies, change each status below to Available or Full. Keep Please inquire if the status is not yet confirmed. -->
-          <li><strong>4-Person Fan Room</strong><span class="status check">Please inquire</span></li>
-          <li><strong>2-Person Fan Room</strong><span class="status check">Please inquire</span></li>
-          <li><strong>Air-Conditioned Room</strong><span class="status check">Please inquire</span></li>
+          <li><strong>4-Person Fan Room</strong><span class="status available">Available</span></li>
+          <li><strong>2-Person Fan Room</strong><span class="status unavailable">Not Available</span></li>
+          <li><strong>Air-Conditioned Room</strong><span class="status unavailable">Not Available</span></li>
         </ul>
         <p style="font-size:13px;margin-top:14px">Availability may change. Please message management to confirm before visiting or making a reservation.</p></div>
     </div>
@@ -96,7 +106,7 @@
     <div class="wrap">
       <div class="section-head"><div class="eyebrow">What to expect</div><h2>A practical place to stay</h2></div>
       <div class="cards">
-        <div class="panel"><h3>Furnished rooms</h3><p>Rooms include a bed mattress, electric fan, and table.</p></div>
+        <div class="panel"><h3>Furnished rooms</h3><p>Rooms include a bed mattress and electric fan.</p></div>
         <div class="panel"><h3>Shared facilities</h3><p>Shared bathrooms, showers, kitchen, and laundry areas are available for residents.</p></div>
         <div class="panel"><h3>Student-friendly location</h3><p>Located in the LSPU Santa Cruz area, just a 2-minute walk from the dorm.</p></div>
       </div>
